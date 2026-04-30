@@ -1,0 +1,53 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# Unit test / coverage reports
+.coverage
+.coverage.*
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environments
+.env
+.venv/
+venv/
+env/
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Project specific data and models
+# 원본 데이터나 생성된 파일들이 깃허브에 올라가지 않도록 방지합니다
+data/*.csv
+data/*.xlsx
+data/*.json
+data/*.tgz
+
+# 학습된 ML 모델 파일 (용량이 큼)
+models/*.pkl
+models/*.joblib
+models/*.h5
+models/*.pt
+
+# 로그 파일
+*.log
+
+# (주의) uv.lock 파일은 패키지 버전을 일관되게 유지하기 위해 git에 포함시키는 것이 일반적입니다.
